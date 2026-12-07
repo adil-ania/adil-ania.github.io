@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ania Adil, PhD — Researcher at INRIA</title>
+<meta name="description" content="Ania Adil, PhD — Researcher (SRP) in the BOOST team at INRIA Saclay. Nonlinear observer design, optimization and control for autonomous and aerospace systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1c2230; --muted:#5b6475; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+    --accent:#1f5f8b; --accent-soft:#e8f0f6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.25;margin:0}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 1.5rem}
+  nav .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:1.1rem;color:var(--ink)}
+  nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:1.25rem;margin:0;padding:0;font-size:.9rem}
+  nav ul a{color:var(--muted)} nav ul a:hover{color:var(--accent);text-decoration:none}
+
+  .wrap{max-width:960px;margin:0 auto}
+  main .wrap{padding:0 1.5rem}
+
+  /* hero */
+  header.hero{padding:4rem 0 3rem;border-bottom:1px solid var(--line)}
+  .hero .wrap{display:grid;grid-template-columns:200px 1fr;gap:2.5rem;align-items:center;padding:0 1.5rem}
+  .hero img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+  .hero h1{font-size:2.6rem}
+  .hero .role{font-size:1.1rem;color:var(--muted);margin:.4rem 0 1rem}
+  .hero p{margin:0 0 1rem;max-width:62ch}
+  .links{display:flex;flex-wrap:wrap;gap:.6rem}
+  .btn{display:inline-block;padding:.45rem .95rem;border:1px solid var(--accent);border-radius:999px;font-size:.88rem;font-weight:500}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn:hover{text-decoration:none;background:var(--accent-soft)} .btn.primary:hover{background:#174a6d}
+
+  section{padding:3rem 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:1.75rem;margin-bottom:1.5rem}
+  section h3.sub{font-family:Inter,sans-serif;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:2rem 0 .8rem}
+  section h3.sub:first-of-type{margin-top:0}
+
+  /* research interests */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.2rem 1.3rem}
+  .card h3{font-size:1.1rem;margin-bottom:.4rem}
+  .card p{margin:0;color:var(--muted);font-size:.95rem}
+
+  /* timeline */
+  .item{display:grid;grid-template-columns:180px 1fr;gap:1.5rem;padding:.9rem 0;border-top:1px dashed var(--line)}
+  .item:first-of-type{border-top:0}
+  .when{color:var(--muted);font-size:.9rem;padding-top:.1rem}
+  .item h4{margin:0;font-size:1rem;font-weight:600}
+  .item .org{color:var(--muted);font-size:.93rem}
+  .item ul{margin:.4rem 0 0;padding-left:1.1rem;font-size:.95rem}
+  .tag{display:inline-block;font-size:.75rem;background:var(--accent-soft);color:var(--accent);border-radius:4px;padding:.05rem .45rem;margin-left:.3rem;font-weight:500;vertical-align:middle}
+
+  /* publications */
+  ol.pubs{margin:0;padding-left:1.4rem}
+  ol.pubs li{margin-bottom:.9rem;padding-left:.3rem}
+  .pubs .t{font-weight:600}
+  .pubs .v{color:var(--muted);font-style:italic}
+  .me{text-decoration:underline;text-decoration-color:#9bb8cc;text-underline-offset:2px}
+
+  ul.plain{margin:0;padding-left:1.1rem}
+  ul.plain li{margin-bottom:.45rem}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+
+  footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.9rem;text-align:center}
+
+  @media (max-width:720px){
+    nav ul{display:none}
+    .hero .wrap{grid-template-columns:1fr;text-align:center;justify-items:center}
+    .hero img{width:150px;height:150px}
+    .hero h1{font-size:2.1rem}
+    .links{justify-content:center}
+    .item{grid-template-columns:1fr;gap:.2rem}
+    .two,.cards{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Ania Adil</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#talks">Talks</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <img src="assets/profile.jpg" alt="Portrait of Ania Adil">
+    <div>
+      <h1>Ania Adil, PhD</h1>
+      <div class="role">Researcher (SRP) · BOOST Team · INRIA Centre de Saclay, Palaiseau, France</div>
+      <p>I work at the intersection of control theory and optimization. My research spans observer design for nonlinear systems with delayed measurements, prescribed-time estimation, and optimization-based planning for autonomous vehicles and commercial aircraft. Before joining INRIA, I was a postdoctoral fellow at the KAUST RISC Lab with Prof. Eric Feron.</p>
+      <div class="links">
+        <a class="btn primary" href="mailto:ania.adil@inria.fr">Email me</a>
+        <a class="btn" href="#publications">Publications</a>
+        <!-- Add your profiles here, e.g.:
+        <a class="btn" href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>
+        <a class="btn" href="https://orcid.org/YOUR-ORCID">ORCID</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>
+        <a class="btn" href="assets/cv.pdf">Download CV</a>
+        -->
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="research">
+  <div class="wrap">
+    <h2>Research interests</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Nonlinear observer design</h3>
+        <p>High-gain and prescribed-time observers for nonlinear systems with delayed output measurements; modulating-function methods for state estimation.</p>
+      </div>
+      <div class="card">
+        <h3>Autonomous traffic management</h3>
+        <p>Optimization-based traffic flow at signalized and unsignalized intersections, with fairness–efficiency trade-offs, safety constraints and scalability.</p>
+      </div>
+      <div class="card">
+        <h3>Air transportation &amp; aircraft formations</h3>
+        <p>Mixed-integer linear programming for collision avoidance and trajectory planning in commercial aircraft formations, with safety guarantees.</p>
+      </div>
+      <div class="card">
+        <h3>Safety-aware planning for UAVs</h3>
+        <p>Pre-flight trajectory planning for urban drones with contingency plans for mechanical and GPS failures.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience &amp; education</h2>
+
+    <h3 class="sub">Positions</h3>
+    <div class="item"><div class="when">Oct 2026 – present</div><div>
+      <h4>Researcher (SRP)</h4>
+      <div class="org">BOOST Team (Bio-informed mOnitoring &amp; Optimization for enhanced Sport &amp; healTh), INRIA, Palaiseau, France</div>
+    </div></div>
+    <div class="item"><div class="when">Jul 2023 – Aug 2026</div><div>
+      <h4>Postdoctoral Fellow</h4>
+      <div class="org">Aerospace and Transportation Systems Team, KAUST RISC Lab, CEMSE Division, King Abdullah University of Science and Technology, Saudi Arabia · PI: Prof. Eric Feron</div>
+      <ul>
+        <li>Led research on optimization-based traffic flow management for autonomous vehicles at intersections.</li>
+        <li>Developed MILP frameworks for collision avoidance and trajectory planning in commercial aircraft formations.</li>
+        <li>Supervised MSc and PhD students in control and optimization.</li>
+      </ul>
+    </div></div>
+    <div class="item"><div class="when">May 2025</div><div>
+      <h4>Visiting Researcher</h4>
+      <div class="org">École Nationale de l’Aviation Civile (ENAC), France</div>
+    </div></div>
+    <div class="item"><div class="when">Oct 2019 – Oct 2021</div><div>
+      <h4>Visiting Researcher</h4>
+      <div class="org">EMANG Estimation, Modeling and Analysis Group, KAUST, Saudi Arabia · PI: Prof. Taous-Meriem Laleg-Kirati</div>
+      <ul>
+        <li>Designed high-gain-like observers for nonlinear systems with delayed measurements.</li>
+        <li>Worked on modulating-function-based methods for state estimation.</li>
+      </ul>
+    </div></div>
+
+    <h3 class="sub">Education</h3>
+    <div class="item"><div class="when">Dec 2018 – Dec 2022</div><div>
+      <h4>Ph.D. in Mathematical Analysis and Application <span class="tag">Very Honorable, with Committee Praise</span></h4>
+      <div class="org">Mouloud Mammeri University of Tizi Ouzou, Algeria · Advisor: Prof. Abdelghani Hamaz</div>
+      <ul>
+        <li>Thesis: <em>On Estimation and Observer Design in Nonlinear Systems: Theory and Application</em></li>
+        <li>Developed the HG/LMI observer and the prescribed-time high-gain observer, applied to water-level estimation in a coupled-tanks plant.</li>
+      </ul>
+    </div></div>
+    <div class="item"><div class="when">Dec 2016 – Jul 2018</div><div>
+      <h4>Master’s in Mathematical Analysis and Application <span class="tag">Ranked 2nd</span></h4>
+      <div class="org">Mouloud Mammeri University of Tizi Ouzou, Algeria</div>
+      <ul><li>Thesis: <em>Study of a reaction-diffusion system modeling the spread of an infectious disease</em></li></ul>
+    </div></div>
+    <div class="item"><div class="when">Sep 2013 – Nov 2016</div><div>
+      <h4>Bachelor’s in Mathematics</h4>
+      <div class="org">Mouloud Mammeri University of Tizi Ouzou, Algeria</div>
+    </div></div>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+
+    <h3 class="sub">Journal articles</h3>
+    <ol class="pubs">
+      <li>A. Almozel, <span class="me">A. Adil</span>, E. Feron. <span class="t">Safety-Aware Pre-Flight Trajectory Planning for Urban UAVs with Contingency Plans for Mechanical and GPS Failure Scenarios.</span> <span class="v">Drones</span>, 9, 708, 2025. <a href="https://www.mdpi.com/2504-446X/9/10/708">[link]</a></li>
+      <li><span class="me">A. Adil</span>, I. N’doye, T.-M. Laleg-Kirati. <span class="t">Prescribed-Time Observer Design for Nonlinear Systems with Delayed Measurements.</span> <span class="v">IEEE Transactions on Automatic Control</span>, 69(11), 8080–8087, 2024. <a href="https://ieeexplore.ieee.org/abstract/document/10549778">[link]</a></li>
+      <li><span class="me">A. Adil</span>, A. Hamaz, I. N’doye, A. Zemouche, T.-M. Laleg-Kirati, F. Bedouhene. <span class="t">On High-Gain Observer Design for Nonlinear Systems with Delayed Output Measurements.</span> <span class="v">Automatica</span>, 141, 110281, 2022. <a href="https://www.sciencedirect.com/science/article/pii/S0005109822001273">[link]</a></li>
+      <li>I. N’doye, D. Zhang, <span class="me">A. Adil</span>, A. Zemouche, R. Rajamani, T.-M. Laleg-Kirati. <span class="t">An LMI-Based Discrete Time Nonlinear Observer for Light-Emitting Diode Optical Communication.</span> <span class="v">Automatica</span>, 141, 110309, 2022. <a href="https://www.sciencedirect.com/science/article/pii/S0005109822001571">[link]</a></li>
+    </ol>
+
+    <h3 class="sub">Conference papers</h3>
+    <ol class="pubs">
+      <li>S. Yang, <span class="me">A. Adil</span>, E. Feron. <span class="t">Mixed-Integer Linear Programming Model for Collision Avoidance Planning in Commercial Aircraft Formations.</span> <span class="v">European Control Conference (ECC)</span>, pp. 1111–1117, 2025. <a href="https://ieeexplore.ieee.org/abstract/document/11187219">[link]</a></li>
+      <li>S. S. Ghori, <span class="me">A. Adil</span>, E. Feron. <span class="t">Early Versus Late Traffic Management for Autonomous Agents.</span> <span class="v">American Control Conference (ACC)</span>, pp. 1002–1008, 2025. <a href="https://ieeexplore.ieee.org/abstract/document/11108008">[link]</a></li>
+      <li>B. Hadj Ali, <span class="me">A. Adil</span>, F. Bedouhene. <span class="t">Modulating Function-Based Fast Convergent Observer for the Coupled Tanks System.</span> <span class="v">International Colloquium on Methods and Tools for Decision Support</span>, 2024. <a href="https://arxiv.org/pdf/2412.18471">[link]</a></li>
+      <li><span class="me">A. Adil</span>, I. N’doye, T.-M. Laleg-Kirati. <span class="t">Modulated-Integral Observer Design with a Virtual Output Derivative Injection Term.</span> <span class="v">IFAC-PapersOnLine (IFAC World Congress 2023)</span>, 56(2), 9881–9886. <a href="https://www.sciencedirect.com/science/article/pii/S2405896323006353">[link]</a></li>
+      <li><span class="me">A. Adil</span>, I. N’doye, T.-M. Laleg-Kirati. <span class="t">High-Gain Observer Design for Nonlinear Systems with Delayed Output Measurements using Time-Varying Gains.</span> <span class="v">IEEE 61st Conference on Decision and Control (CDC)</span>, Cancún, pp. 235–240, 2022. <a href="https://ieeexplore.ieee.org/abstract/document/9992555">[link]</a></li>
+      <li><span class="me">A. Adil</span>, I. N’Doye, A. Hamaz, A. Zemouche, T.-M. Laleg-Kirati. <span class="t">Prescribed-Time High-Gain Nonlinear Observer Design for Triangular Systems.</span> <span class="v">9th International Conference on Systems and Control (ICSC)</span>, pp. 252–257, 2021. <a href="https://ieeexplore.ieee.org/abstract/document/9666587">[link]</a></li>
+      <li><span class="me">A. Adil</span>, I. N’Doye, A. Zemouche, A. Hamaz, T.-M. Laleg-Kirati. <span class="t">Coupled Tanks State Estimation Using a High-Gain Like Observer.</span> <span class="v">IFAC-PapersOnLine (IFAC MICNON 2021)</span>, 54(14), 96–101, 2021. <a href="https://www.sciencedirect.com/science/article/pii/S2405896321017407">[link]</a></li>
+      <li><span class="me">A. Adil</span>, A. Zemouche, A. Hamaz, T.-M. Laleg-Kirati, I. N’Doye, F. Bedouhene. <span class="t">High-Gain Observer Design for Nonlinear Systems with Delayed Outputs.</span> <span class="v">IFAC-PapersOnLine (IFAC World Congress 2020)</span>, 53(2), 5057–5062, 2020. <a href="https://www.sciencedirect.com/science/article/pii/S2405896320314890">[link]</a></li>
+    </ol>
+
+    <h3 class="sub">Book chapters</h3>
+    <ol class="pubs">
+      <li>B. Hadj Ali, <span class="me">A. Adil</span>, F. Bedouhene. <span class="t">Modulating Function-Based Fast Convergent Observer for the Coupled Tanks System.</span> In <span class="v">International Colloquium on Methods and Tools for Decision Support</span>, pp. 198–216, Springer Nature Singapore, 2024. <a href="https://doi.org/10.1007/978-981-96-9808-0_14">[link]</a></li>
+      <li>I. N’Doye, D. Zhang, <span class="me">A. Adil</span>, A. Zemouche, R. Rajamani, T.-M. Laleg-Kirati. <span class="t">A Resilient Nonlinear Observer for Light-Emitting Diode Optical Wireless Communication under Actuator Fault and Noise Jamming.</span> In <span class="v">Security and Resilience in Cyber-Physical Systems</span>, pp. 347–376, Springer, 2022. <a href="https://link.springer.com/chapter/10.1007/978-3-030-97166-3_14">[link]</a></li>
+    </ol>
+
+    <h3 class="sub">Preprints &amp; submitted</h3>
+    <ol class="pubs">
+      <li>S. Yang, <span class="me">A. Adil</span>, D. Delahaye, E. Feron. <span class="t">Regional Traffic Redistribution after the 28 February 2026 Middle East Airspace Disruption: A One-Week Before-and-After Analysis.</span> Submitted to <span class="v">Journal of Air Transport Management</span>.</li>
+      <li>Y.-H. Chen, S. Ghori, <span class="me">A. Adil</span>, E. Feron, C. Belta. <span class="t">Long-Horizon Geometry-Aware Navigation among Polytopes via MILP-MPC and Minkowski-Based CBFs.</span> Submitted to <span class="v">65th IEEE Conference on Decision and Control</span>. <a href="https://arxiv.org/abs/2604.00162">[arXiv]</a></li>
+      <li>S. Yang, <span class="me">A. Adil</span>, E. Feron. <span class="t">Impact of Formation Size, Geometry, and Role Assignment on Collision-Avoidance Performance of Commercial Aircraft Formations.</span> <span class="v">Second US-Europe Air Transportation Research and Development Symposium (ATRDS 2026)</span>, accepted.</li>
+      <li>S. S. Ghori, <span class="me">A. Adil</span>, E. Feron. <span class="t">Early Intervention Strategies for Fairness and Efficiency at Autonomous Single-Intersection Traffic Flows.</span> Submitted to <span class="v">IEEE Transactions on Intelligent Transportation Systems</span>.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="teaching">
+  <div class="wrap">
+    <h2>Teaching &amp; supervision</h2>
+
+    <h3 class="sub">Teaching</h3>
+    <div class="item"><div class="when">Fall 2024 &amp; Fall 2025</div><div>
+      <h4>Guest Lecturer, KAUST</h4>
+      <div class="org">Linear Control Systems (ME 221A, Fall 2024) · Dynamic Programming and Optimal Control (ECE 372, Fall 2025) · Master’s students · Principal lecturer: Eric Feron</div>
+    </div></div>
+    <div class="item"><div class="when">Jan – Apr 2023</div><div>
+      <h4>Lecturer, Mouloud Mammeri University of Tizi Ouzou</h4>
+      <div class="org">“Mathematics in English” for faculty members — strategies for English-medium mathematics instruction, in collaboration with CEIL</div>
+    </div></div>
+    <div class="item"><div class="when">Oct 2021</div><div>
+      <h4>Guest Lecturer, KAUST</h4>
+      <div class="org">Estimation in Finite Time and in Fixed/Prescribed Time · Master’s and PhD students</div>
+    </div></div>
+    <div class="item"><div class="when">Nov 2018 – Jun 2019</div><div>
+      <h4>Teaching Assistant, Mouloud Mammeri University of Tizi Ouzou</h4>
+      <div class="org">Real Analysis tutorials for first-year mathematics and computer science students (192 hours)</div>
+    </div></div>
+    <div class="item"><div class="when">2024</div><div>
+      <h4>Higher Education Teaching Certificate</h4>
+      <div class="org">Derek Bok Center for Teaching and Learning, Harvard University</div>
+    </div></div>
+
+    <h3 class="sub">Student supervision</h3>
+    <div class="two">
+      <div>
+        <strong>PhD students</strong>
+        <ul class="plain">
+          <li>Songqiying Yang (2025–present), KAUST</li>
+          <li>Bahia Hadj-Ali (2024–present), UMMTO — co-advised with Prof. Fazia Bedouhene</li>
+          <li>Salman S. Ghori (2023–present), KAUST</li>
+          <li>Amin Almozel (2024–2025), KAUST</li>
+        </ul>
+      </div>
+      <div>
+        <strong>Master’s students</strong>
+        <ul class="plain">
+          <li>Ali Aldorzi (2025), KAUST</li>
+          <li>Songqiying Yang (2024–2025), KAUST</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="talks">
+  <div class="wrap">
+    <h2>Talks &amp; research visits</h2>
+    <h3 class="sub">Invited talks — “Prescribed-Time Observer Design for Nonlinear Systems with Delayed Measurements”</h3>
+    <ul class="plain">
+      <li>University of Oxford, UK — Feb 2025 (host: Prof. Paul Goulart)</li>
+      <li>Université Libre de Bruxelles, Belgium — Feb 2025 (host: Prof. Emanuele Garone)</li>
+      <li>École Nationale de l’Aviation Civile (ENAC), France — Feb 2025 (host: Prof. Daniel Delahaye)</li>
+      <li>Laboratoire des Signaux et Systèmes (L2S), CentraleSupélec, France — Feb 2025</li>
+      <li>Institute for Systems and Robotics (ISR-Lisboa), Instituto Superior Técnico, Portugal — Jan 2025 (host: Prof. António Pascoal)</li>
+    </ul>
+    <h3 class="sub">Other talks</h3>
+    <ul class="plain">
+      <li>“State Estimation using Modulating Functions”, KAUST — Jan 2022</li>
+      <li>“Estimation in Finite-Time and in Fixed/Prescribed-Time”, KAUST — Oct 2021</li>
+      <li>“High-Gain Observer Design for a Class of Nonlinear Systems”, KAUST — Mar 2020</li>
+      <li>“Overview on Observer Design for Lipschitz Nonlinear Systems”, UMMTO — Jun 2019</li>
+    </ul>
+  </div>
+</section>
+
+<section id="service">
+  <div class="wrap">
+    <h2>Service &amp; outreach</h2>
+    <div class="two">
+      <div>
+        <h3 class="sub">Reviewing</h3>
+        <p style="margin:0">Automatica · IEEE Transactions on Control of Network Systems · IEEE Transactions on Industrial Informatics · IEEE Systems Journal · IEEE Control Systems Letters · Nonlinear Dynamics · International Journal of Robust and Nonlinear Control · Proc. IMechE Part I and Part G · IFAC World Congress · IEEE CDC · IEEE ACC · MTNS · ICMTDS</p>
+        <h3 class="sub">Conference organization</h3>
+        <p style="margin:0">Session chair, 2025 IEEE American Control Conference (July 2025)</p>
+      </div>
+      <div>
+        <h3 class="sub">Outreach</h3>
+        <ul class="plain">
+          <li>Mentor, KAUST–ARAMCO Hackathon 2024 &amp; 2025 — mentored teams placed 1st and 2nd</li>
+          <li>Lab representative and coordinator, International MATE ROV program, The KAUST School (2024)</li>
+          <li>Volunteer, Computer Science Education Week, The KAUST School (2023–2025)</li>
+        </ul>
+        <h3 class="sub">Languages &amp; tools</h3>
+        <p style="margin:0">French, Arabic (native/bilingual) · English (full professional) · Python, MATLAB</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="border-bottom:0">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p style="margin:0 0 .4rem">BOOST Team, INRIA Centre de Saclay, Palaiseau, France</p>
+    <p style="margin:0"><a href="mailto:ania.adil@inria.fr">ania.adil@inria.fr</a> · <a href="mailto:ania.aadil@gmail.com">ania.aadil@gmail.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y">2026</span> Ania Adil</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
