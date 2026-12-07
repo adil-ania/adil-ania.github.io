@@ -80,7 +80,7 @@
     return '<div class="stat"><b data-to="' + s[0] + '">' + (reduceMotion ? s[0] : 0) + "</b><span>" + s[1] + "</span></div>";
   }).join("");
   var hero = $("header.hero");
-  hero.parentNode.insertBefore(statsEl, hero.nextSibling);
+  /* numbers section hidden: hero.parentNode.insertBefore(statsEl, hero.nextSibling); */
 
   function countUp(el) {
     var to = +el.getAttribute("data-to"), start = null, dur = 1200;
