@@ -32,7 +32,7 @@
     themeBtn.title = t === "dark" ? "Light mode" : "Dark mode";
   }
   var saved = store.get("theme");
-  setTheme(saved || "dark");
+  setTheme("light");
   themeBtn.addEventListener("click", function () {
     var t = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
     setTheme(t); store.set("theme", t);
