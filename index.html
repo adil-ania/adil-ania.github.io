@@ -10,8 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#101619; --muted:#55606a; --line:#dfe3e5; --bg:#f4f6f6; --card:#ffffff;
-    --accent:#9a6a14; --accent-soft:#f6eedd;
+    --ink:#ececf1; --muted:#a5a3b3; --line:#2a2833; --bg:#0b0a0f; --card:#15131b;
+    --accent:#b794f6; --accent-soft:#2a2140; color-scheme:dark;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -21,7 +21,7 @@
   h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.25;margin:0}
 
   /* nav */
-  nav{position:sticky;top:0;z-index:10;background:rgba(244,246,246,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,10,15,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 1.5rem}
   nav .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:1.1rem;color:var(--ink)}
   nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:1.25rem;margin:0;padding:0;font-size:.9rem}
@@ -33,14 +33,14 @@
   /* hero */
   header.hero{padding:4rem 0 3rem;border-bottom:1px solid var(--line)}
   .hero .wrap{display:grid;grid-template-columns:200px 1fr;gap:2.5rem;align-items:center;padding:0 1.5rem}
-  .hero img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+  .hero img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid #15131b;box-shadow:0 4px 20px rgba(0,0,0,.4)}
   .hero h1{font-size:2.6rem}
   .hero .role{font-size:1.1rem;color:var(--muted);margin:.4rem 0 1rem}
   .hero p{margin:0 0 1rem;max-width:62ch}
   .links{display:flex;flex-wrap:wrap;gap:.6rem}
   .btn{display:inline-block;padding:.45rem .95rem;border:1px solid var(--accent);border-radius:999px;font-size:.88rem;font-weight:500}
-  .btn.primary{background:var(--accent);color:#fff}
-  .btn:hover{text-decoration:none;background:var(--accent-soft)} .btn.primary:hover{background:#7d5510}
+  .btn.primary{background:var(--accent);color:#111}
+  .btn:hover{text-decoration:none;background:var(--accent-soft)} .btn.primary:hover{background:#9f7aea}
 
   section{padding:3rem 0;border-bottom:1px solid var(--line)}
   section h2{font-size:1.75rem;margin-bottom:1.5rem}
